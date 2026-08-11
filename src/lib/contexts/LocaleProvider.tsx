@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, PropsWithChildren, useContext } from "react";
+import { createContext, type PropsWithChildren, useContext } from "react";
 
 const context = createContext("");
 

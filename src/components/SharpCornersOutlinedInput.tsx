@@ -1,4 +1,4 @@
-import { OutlinedInput, OutlinedInputProps } from "@mui/material";
+import { OutlinedInput, type OutlinedInputProps } from "@mui/material";
 
 export default function SharpCornersOutlinedInput(
   {

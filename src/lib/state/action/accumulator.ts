@@ -1,13 +1,14 @@
 // This file is an example of action declaration.
 
-import IAction from ".";
+import type IAction from ".";
 
-export enum ActionType {
-  INCREMENT = "Increment",
-  DECREMENT = "Decrement",
-  RESET = "Reset",
-  SET = "Set",
-};
+export const ActionType = {
+  INCREMENT: "Increment",
+  DECREMENT: "Decrement",
+  RESET: "Reset",
+  SET: "Set",
+} as const;
+export type ActionType = typeof ActionType[keyof typeof ActionType];
 
 export interface SetAction extends IAction {
   num: number;

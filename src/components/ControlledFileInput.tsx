@@ -1,6 +1,6 @@
 "use client";
 
-import { createRef, InputHTMLAttributes, RefObject, useCallback, useEffect } from "react";
+import { createRef, type InputHTMLAttributes, type RefObject, useCallback, useEffect } from "react";
 
 export default function ControlledFileInput(props: Omit<InputHTMLAttributes<HTMLInputElement>, "type"> & {
   ref?: RefObject<HTMLInputElement | null>;

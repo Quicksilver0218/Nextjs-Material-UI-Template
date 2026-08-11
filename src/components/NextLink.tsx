@@ -1,7 +1,7 @@
 "use client";
 
-import Link, { LinkProps } from "next/link";
-import { PropsWithChildren } from "react";
+import Link, { type LinkProps } from "next/link";
+import type { PropsWithChildren } from "react";
 
 export default function NextLink({ prefetch, onClick, children, ...props }: PropsWithChildren<LinkProps>) {
   return (

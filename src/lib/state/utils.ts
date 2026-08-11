@@ -1,5 +1,6 @@
-import { Reducer } from "react";
-import IAction from "./action";
+import type { Reducer } from "react";
+
+import type IAction from "./action";
 
 export function combineReducers<T> (reducerMap: {
   [Property in keyof T]: Reducer<T[Property], IAction>;
